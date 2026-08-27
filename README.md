@@ -1,8 +1,11 @@
 ## HiHi! I'm Bo
 he/him pronouns
--I play ponytown and draw alot. 
--I also love to draw!
--I'm currently intrested in Ryan Gosling
+
+I play ponytown and draw alot. 
+
+I also love to draw!
+
+I'm currently intrested in Ryan Gosling
 
 <!--
 **Thatsugs/Thatsugs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
